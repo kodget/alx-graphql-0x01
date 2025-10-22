@@ -1,4 +1,4 @@
-import { ApolloClient, InMemoryCache, HttpLink } from "../alx-rick-and-morty-app/node_modules/@apollo/client";
+import { ApolloClient, InMemoryCache, HttpLink } from "@apollo/client";
 
 const client = new ApolloClient({
   link: new HttpLink({
