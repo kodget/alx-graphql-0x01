@@ -1,0 +1,7 @@
+{
+  "name": "alx-graphql-0x01",
+  "dependencies": {
+    "@apollo/client": "^4.0.7",
+    "graphql": "^16.11.0"
+  }
+}
